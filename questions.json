@@ -1,0 +1,478 @@
+{
+  "heading": "select a topic",
+  "topics": [
+    {
+      "heading": "Nouns",
+      "questions": [
+  {
+    "questionNo": 1,
+    "question": "Which of the following is a concrete noun?",
+    "options": [
+      { "text": "happiness" },
+      { "text": "bravery" },
+      { "text": "pencil" },
+      { "text": "love" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 2,
+    "question": "Which of the following is a collective noun?",
+    "options": [
+      { "text": "team" },
+      { "text": "happiness" },
+      { "text": "dog" },
+      { "text": "milk" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 3,
+    "question": "Which of the following is a countable noun?",
+    "options": [
+      { "text": "water" },
+      { "text": "furniture" },
+      { "text": "apple" },
+      { "text": "sugar" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 4,
+    "question": "\"Herd\" is a collective noun.",
+    "options": [
+      { "text": "True" },
+      { "text": "False" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 5,
+    "question": "Which of the following is an abstract noun?",
+    "options": [
+      { "text": "tree" },
+      { "text": "laughter" },
+      { "text": "chair" },
+      { "text": "computer" }
+    ],
+    "answer": 1
+  }
+]
+ 
+    },
+    {
+      "heading": "Pronouns",
+      "questions": [
+  {
+    "questionNo": 6,
+    "question": "Which of the following is a possessive pronoun?",
+    "options": [
+      { "text": "he" },
+      { "text": "him" },
+      { "text": "his" },
+      { "text": "himself" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 7,
+    "question": "Name the highlighted pronoun in the following sentence:<br>\"The book <b style='color:blue'><u>that</u></b> I borrowed from the library is due next week.\"",
+    "options": [
+      { "text": "Demonstrative" },
+      { "text": "Reflexive" },
+      { "text": "Relative" },
+      { "text": "Possessive" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 8,
+    "question": "\"Them\" is a demonstrative pronoun.",
+    "options": [
+      { "text": "True" },
+      { "text": "False" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 9,
+    "question": "Which sentence uses a reflexive pronoun correctly?",
+    "options": [
+      { "text": "She gave the book to herself." },
+      { "text": "He did it by him." },
+      { "text": "They are going by theirselves." },
+      { "text": "I will do it by me." }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 10,
+    "question": "Which of the following is a relative pronoun?",
+    "options": [
+      { "text": "we" },
+      { "text": "which" },
+      { "text": "her" },
+      { "text": "those" }
+    ],
+    "answer": 1
+  }
+]
+
+      
+    },
+    {
+      "heading": "Verbs-I",
+      "questions": [
+  {
+    "questionNo": 11,
+    "question": "Which type of verb is used in the following sentence?<br>\"She sang a beautiful song.\"",
+    "options": [
+      { "text": "Transitive Verb" },
+      { "text": "Intransitive Verb" },
+      { "text": "Helping Verb" },
+      { "text": "Modal Verb" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 12,
+    "question": "Choose the intransitive verb in the following sentence:<br>\"The baby slept soundly through the night.\"",
+    "options": [
+      { "text": "baby" },
+      { "text": "slept" },
+      { "text": "soundly" },
+      { "text": "night" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 13,
+    "question": "Identify the highlighted verb in the following sentence:<br>\"You <b style='color:blue'><u>should</u></b> finish your homework before playing video games.\"",
+    "options": [
+      { "text": "Modal verb" },
+      { "text": "Action verb" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 14,
+    "question": "\"Can\" is a transitive verb.",
+    "options": [
+      { "text": "True" },
+      { "text": "False" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 15,
+    "question": "Identify the modal verb that shows a future possibility:<br>\"They ______ travel to Japan next year.\"",
+    "options": [
+      { "text": "must" },
+      { "text": "can" },
+      { "text": "might" },
+      { "text": "should" }
+    ],
+    "answer": 2
+  }
+]
+
+      
+    },
+    {
+      "heading": "Verbs-II",
+      "questions": [
+  {
+    "questionNo": 16,
+    "question": "\"Has\" is a modal verb.",
+    "options": [
+      { "text": "True" },
+      { "text": "False" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 17,
+    "question": "Identify the highlighted verb:<br>They <b style='color:blue'><u>were</u></b> playing basketball when the heavy rain suddenly began.",
+    "options": [
+      { "text": "Helping verb" },
+      { "text": "Linking verb" },
+      { "text": "Action verb" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 18,
+    "question": "Identify the highlighted verb:<br>The new student <b style='color:blue'><u>seems</u></b> confident and eager to join the group discussion.",
+    "options": [
+      { "text": "Linking verb" },
+      { "text": "Helping verb" },
+      { "text": "Action verb" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 19,
+    "question": "Identify the highlighted verb:<br>I <b style='color:blue'><u>have</u></b> finished all my homework before dinner time.",
+    "options": [
+      { "text": "Helping verb" },
+      { "text": "Linking verb" },
+      { "text": "Action verb" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 20,
+    "question": "Identify the highlighted verb:<br>The artist <b style='color:blue'><u>painted</u></b> a beautiful sunset on the wall.",
+    "options": [
+      { "text": "Transitive verb" },
+      { "text": "Intransitive verb" }
+    ],
+    "answer": 0
+  }
+]
+
+      
+    },
+    {
+      "heading": "Adjectives and It’s Types",
+      "questions": [
+  {
+    "questionNo": 21,
+    "question": "Which type of adjective is used in the following sentence?<br>\"The red car is parked in the garage.\"",
+    "options": [
+      { "text": "Quantitative Adjective" },
+      { "text": "Qualitative Adjective" },
+      { "text": "Demonstrative Adjective" },
+      { "text": "Possessive Adjective" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 22,
+    "question": "Choose the interrogative adjective in the following sentence:<br>\"Whose bag is this?\"",
+    "options": [
+      { "text": "bag" },
+      { "text": "is" },
+      { "text": "this" },
+      { "text": "Whose" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 23,
+    "question": "Identify the highlighted adjective in the following sentence:<br>\"She brought <b style='color:blue'><u>her</u></b> own lunch to school.\"",
+    "options": [
+      { "text": "Quantitative" },
+      { "text": "Demonstrative" },
+      { "text": "Possessive" },
+      { "text": "Interrogative" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 24,
+    "question": "\"Few\" is a quantitative adjective.",
+    "options": [
+      { "text": "True" },
+      { "text": "False" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 25,
+    "question": "\"Those\" is a possessive adjective.",
+    "options": [
+      { "text": "True" },
+      { "text": "False" }
+    ],
+    "answer": 1
+  }
+]
+      
+    },
+    {
+      "heading": "Degree of Adjectives",
+      "questions": [
+  {
+    "questionNo": 26,
+    "question": "Which sentence uses a superlative adjective correctly?",
+    "options": [
+      { "text": "This is the more interesting movie I’ve ever seen." },
+      { "text": "This is the interestinger movie I’ve seen." },
+      { "text": "This is the most interesting movie I’ve ever seen." },
+      { "text": "This is the interestingest movie I’ve ever seen." }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 27,
+    "question": "Out of all the students, Mia was the _______.",
+    "options": [
+      { "text": "smart" },
+      { "text": "smarter" },
+      { "text": "smartest" },
+      { "text": "most smart" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 28,
+    "question": "Her handwriting is ______ than mine.",
+    "options": [
+      { "text": "neatest" },
+      { "text": "more neat" },
+      { "text": "neater" },
+      { "text": "most neat" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 29,
+    "question": "This mountain trail was ______ than the last one.",
+    "options": [
+      { "text": "difficult" },
+      { "text": "more difficult" },
+      { "text": "difficulter" },
+      { "text": "most difficult" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 30,
+    "question": "This math test is _______ than the last one.",
+    "options": [
+      { "text": "hard" },
+      { "text": "hardest" },
+      { "text": "more hard" },
+      { "text": "harder" }
+    ],
+    "answer": 3
+  }
+]
+  
+    },
+    {
+      "heading": "Inference",
+      "questions": [
+  {
+    "questionNo": 31,
+    "question": "\"It was very quiet in the classroom. The students were sitting still at their desks.\"<br> What can you infer about the classroom?",
+    "options": [
+      { "text": "The students were loud" },
+      { "text": "The students were listening carefully" },
+      { "text": "The students were excited" },
+      { "text": "The students were talking" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 32,
+    "question": "What can you infer about a character who is always late to school?",
+    "options": [
+      { "text": "They are disorganised or have trouble managing time" },
+      { "text": "They love school" },
+      { "text": "They want to learn" },
+      { "text": "None of the above" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 33,
+    "question": "If a character always finishes their homework early and has plenty of time to play, what can you infer about their habits?",
+    "options": [
+      { "text": "They procrastinate" },
+      { "text": "They manage their time well" },
+      { "text": "They do not like to study" },
+      { "text": "All of the above" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 34,
+    "question": "If a student brings a book to read during recess every day, what can you infer about the student?",
+    "options": [
+      { "text": "They are afraid of sports" },
+      { "text": "They love to read" },
+      { "text": "They don’t like their friends" },
+      { "text": "They have too much homework" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 35,
+    "question": "If a boy is sweating and breathing hard after running a race, what can you infer about him?",
+    "options": [
+      { "text": "He didn't try very hard" },
+      { "text": "He is feeling lazy" },
+      { "text": "He put a lot of effort into the race" },
+      { "text": "He didn't finish the race" }
+    ],
+    "answer": 2
+  }
+]
+  
+    },
+    {
+      "heading": "Word Meanings and Homophones",
+      "questions": [
+  {
+    "questionNo": 36,
+    "question": "Which sentence correctly uses the word devastating?",
+    "options": [
+      { "text": "The party had a devastating amount of fun." },
+      { "text": "The movie had a devastating ending that made everyone laugh." },
+      { "text": "The flood had a devastating effect on the village, destroying homes." },
+      { "text": "The weather was devastatingly calm and quiet." }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 37,
+    "question": "“The severity of the storm forced everyone to stay indoors.” What does severity mean in this sentence?",
+    "options": [
+      { "text": "Mildness or gentleness" },
+      { "text": "Strength or seriousness" },
+      { "text": "Unimportance or carelessness" },
+      { "text": "The beauty of something" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 38,
+    "question": "What does the word discernment mean?",
+    "options": [
+      { "text": "The ability to speak clearly" },
+      { "text": "The ability to judge well and make wise decisions" },
+      { "text": "The act of working in a group" },
+      { "text": "The process of building something" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 39,
+    "question": "The ecosystems of the rainforest are __________, with each species depending on others for survival.",
+    "options": [
+      { "text": "broken" },
+      { "text": "imaginary" },
+      { "text": "interconnected" },
+      { "text": "separated" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 40,
+    "question": "Which sentence uses “compiling” correctly?",
+    "options": [
+      { "text": "She is compiling recipes for her new cookbook." },
+      { "text": "She is compiling a picture on the wall." },
+      { "text": "She is compiling a race to win a prize." },
+      { "text": "None of the above" }
+    ],
+    "answer": 0
+  }
+]
+
+      
+    }
+  ]
+}
